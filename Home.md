@@ -3,7 +3,7 @@
 Добро пожаловать в документацию проекта **FunScrut**!  
 Здесь вы найдете описание всех страниц сайта, а также инструкции по работе с API.
 
-![Логотип или изображение проекта](https://github.com/nikolay-klekto/fs-platform-ru/blob/main/config/Screenshot%202024-09-03%20202042.png)  
+![Логотип или изображение проекта](https://github.com/nikolay-klekto/fs-platform-ru/blob/main/config/Screenshot%202024-09-03%20182020.png)  
 
 ## 📌 Основные разделы  
 
