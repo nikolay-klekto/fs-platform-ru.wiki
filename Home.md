@@ -12,7 +12,7 @@
 
 ## 📂 Дополнительные материалы  
 
-- [Figma-дизайн](https://figma.com/your-design)  
+- [Figma-дизайн](https://www.figma.com/design/CINp2DdSbIhsea3F1qUssc/Funscrut-final-version?t=tslOZD6kWeN4ZLMc-0)  
 - [Файл для Insomnia](https://your-insomnia-file-link)  
 
 ---  
