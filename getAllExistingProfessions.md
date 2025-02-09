@@ -8,3 +8,16 @@
 URL: [http://45.135.234.61:8183/graphql](http://45.135.234.61:8186/graphql)
 
 ***
+```
+getAllExistingProfessions
+query {
+  getAllExistingProfessions{
+		id
+		description
+		name
+		clientsNumber
+		professionIndustry
+		pricePerWeek
+		}
+}
+```
