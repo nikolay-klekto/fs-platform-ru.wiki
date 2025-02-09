@@ -7,3 +7,16 @@
 Для заполнения необходимо взять поле pricePerWeek для соответствующего типа стажировки.
 
 ***
+```
+getLowestPricesByInternshipTypes
+query {
+		getLowestPricesByInternshipTypes{
+		internshipType{
+			id
+			name
+			description
+		}
+		pricePerDay
+	}
+}
+```
