@@ -11,3 +11,14 @@
 Картинки логотипов лежат в файловой структуре сервера. Путь к папке: /home/Nikolay/funScrut/photos/companies/logo
 
 ***
+```
+getNMostPopularProfessions
+query  {
+	getNMostPopularProfessions(quantity:4){
+		id
+		description
+		name
+		pricePerWeek
+	}
+}
+```
