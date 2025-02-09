@@ -13,3 +13,42 @@
 Дополнительная информация для карточек архива получается по запросу: [getAllReviewByClientId](getAllReviewByClientId)
 
 ***
+```
+getOrdersByBasketId
+query {
+	getOrdersByBasketId(basketId: 17) {
+		id
+		orderStatus
+		companyProfession{
+			profession{
+				id
+				name
+			}
+			company{
+				id
+				name
+			}
+			internshipType{
+				id
+				name
+			}
+		}
+		startWorkDate
+		totalWorkDays
+		office{
+			address{
+				id
+				city{
+					id
+					name
+				}
+				street
+				officeNumber
+				house
+			}
+		}
+		price
+		dateCreated
+	}
+}
+```
