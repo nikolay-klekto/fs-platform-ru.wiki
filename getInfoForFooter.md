@@ -7,4 +7,17 @@
 
 
 ***
-
+```
+getInfoForFooter
+query {
+	getInfoForFooter{
+		phoneNumber
+		clientEmail
+		instLink
+		tgLink
+		linkedinLink
+		footerOfficialInfo
+		footerAdditionalInfo
+	}
+}
+```
