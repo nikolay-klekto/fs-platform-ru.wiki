@@ -2,16 +2,18 @@
 
 ***
 ```
-getInfoForFooter
+getInfoForContactPage
 query {
-	getInfoForFooter{
+	getInfoForContactPage{
 		phoneNumber
 		clientEmail
+		partnerEmail
+		candidateEmail
+		officeCity
+		officeAddress
 		instLink
 		tgLink
 		linkedinLink
-		footerOfficialInfo
-		footerAdditionalInfo
 	}
 }
 ```
