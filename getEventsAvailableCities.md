@@ -5,3 +5,11 @@
 Необходим для отображения в фильтре “Город”.
 
 ***
+```
+getEventsAvailableCities
+query {
+	getEventsAllAvailableCities {
+		name
+	}
+}
+```
