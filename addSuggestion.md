@@ -4,6 +4,8 @@
  
 На экране при нажатии на кнопку “отправить” появляется модальное окно:
 
+![изображение4](https://github.com/nikolay-klekto/fs-platform-ru/blob/photo-ins/photos/AD_4nXduXSbFjMPFmvPtpEJSxlROjcQXYr5aIfXD75U8R1zVn_u5Palz44MrfmbkcWFmiW5oxVii75amBRFAVehmHrswji3KK_wbIGCiF2dmmcECTfk_PxgxCe50HJSzDL39o0GYKT9D5A.png)
+
 Если здесь он не вводит email, то отправляем запрос только с полем companyName, если пользователь вводит ещё и email, добавляем к запросу поле email. Поле professionName на этой странице не используется.
 
 URL: [http://45.135.234.61:8184/graphql](http://45.135.234.61:8186/graphql)
