@@ -8,3 +8,13 @@
 * description – текст, отображающийся при наведении на подсказку 
 
 ***
+```
+getAllEventCategories
+query {
+	getAllEventCategories{
+		id
+		category
+		description
+	}
+}
+```
