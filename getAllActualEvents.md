@@ -17,3 +17,27 @@
 Картинки мероприятий лежат в файловой структуре сервера. Путь к папке: /home/Nikolay/funScrut/photos/events
 
 ***
+```
+getAllActualEvents
+query {
+	getAllActualEvents {
+		id
+		date
+		description
+		name
+		publicPlaceName
+		site
+		price
+		city{
+			id
+			name
+		}
+		time
+		organizer
+		eventCategory{
+			id
+			category
+		}
+	}
+}
+```
