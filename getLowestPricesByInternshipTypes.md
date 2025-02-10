@@ -4,7 +4,7 @@
 
 Используется в этих окнах:
 
-![изображение7](https://github.com/nikolay-klekto/fs-platform-ru/blob/photo-ins/photos/AD_4nXf3wAT3jYu-QpMtif7d810ft-f5IUkxsWfVONLVjtBR1n9EErIU4em6ITvUKUddF0SxG5ZIvsmQEF69C__kky5TmasAp2e7jqNtlkw_hahEeiGNNk-1vuvqq8aw9m89jC-XsoZH.png)
+![изображение7](https://github.com/nikolay-klekto/fs-platform-ru/blob/main/photos/AD_4nXf3wAT3jYu-QpMtif7d810ft-f5IUkxsWfVONLVjtBR1n9EErIU4em6ITvUKUddF0SxG5ZIvsmQEF69C__kky5TmasAp2e7jqNtlkw_hahEeiGNNk-1vuvqq8aw9m89jC-XsoZH.png)
 
 Для заполнения необходимо взять поле pricePerWeek для соответствующего типа стажировки.
 
