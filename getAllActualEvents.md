@@ -12,7 +12,7 @@
 
 * time – пишется в той же строке что и дата 
 
-* organizer – организатор ![изображение1](https://github.com/nikolay-klekto/fs-platform-ru/blob/photo-ins/photos/AD_4nXepnt-tRLCsWj6fGWP1f8-Sppq_OuXy8kOPoUDRGKoexmNUSKuqk4EKB9ghfQ82W5uLgJNfPtKIwi3X6M_ezDEKEb17o1rMU-nWHANJFK7u3mpH3j7D4ujRtaHBK_tephwTEMMt3g.png)
+* organizer – организатор ![изображение1](https://github.com/nikolay-klekto/fs-platform-ru/blob/main/photos/AD_4nXepnt-tRLCsWj6fGWP1f8-Sppq_OuXy8kOPoUDRGKoexmNUSKuqk4EKB9ghfQ82W5uLgJNfPtKIwi3X6M_ezDEKEb17o1rMU-nWHANJFK7u3mpH3j7D4ujRtaHBK_tephwTEMMt3g.png)
 
 Картинки мероприятий лежат в файловой структуре сервера. Путь к папке: /home/Nikolay/funScrut/photos/events
 
