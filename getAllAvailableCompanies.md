@@ -19,6 +19,7 @@ query {
 		site
 		shortDescription
 		workTime
+		pricePerWeek
 		}
 	}
 ```
