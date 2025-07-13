@@ -4,12 +4,12 @@
 
 Пояснение к полям:
 * clientsNumber – число пользователей, прошедших стажировку. Чем оно больше, тем выше рейтинг стажировки. Соответственно, сортируем на странице по этому полю.
+* internshipTypeId – вид стажировки. Используется для сортировки в фильтре. Приходят данные с типом String в таком виде: "1" или "2" или "1,2" если стажировка имеет несколько видов.
 
 URL: [http://45.135.234.61:8183/graphql](http://45.135.234.61:8186/graphql)
 
 ***
 ```
-getAllExistingProfessions
 query {
   getAllExistingProfessions{
 		id
@@ -18,6 +18,7 @@ query {
 		clientsNumber
 		professionIndustry
 		pricePerWeek
+		internshipTypeId
 		}
 }
 ```
